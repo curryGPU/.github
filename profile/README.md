@@ -2,7 +2,7 @@
 
 **English** | [中文](README_ZH.md)
 
-Full-stack GPU architecture, simulators, compilers, and chip engineering infrastructure — [rippleeda.ai](https://rippleeda.ai)
+Full-stack GPU architecture, simulators, compilers, and chip engineering infrastructure — [ripplesilicon.ai](https://ripplesilicon.ai/)
 
 We build an end-to-end GPU hardware and software stack spanning ISA specification, RTL design, cycle-accurate & multi-fidelity simulation, compiler/runtime toolchains, and multi-machine verification workflows. Selected foundational components and engineering documentation are open-sourced below.
 
@@ -16,4 +16,4 @@ We build an end-to-end GPU hardware and software stack spanning ISA specificatio
 
 ## Links
 
-- Website: [rippleeda.ai](https://rippleeda.ai)
+- Website: [ripplesilicon.ai](https://ripplesilicon.ai/)
