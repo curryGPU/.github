@@ -17,5 +17,5 @@ We build an end-to-end GPU hardware and software stack spanning ISA specificatio
 ## Links
 
 - Project Website: [currygpu.com](https://currygpu.com/)
-- Company Website: [ripplesilicon.ai](https://ripplesilicon.ai/)
+- Ripple Website: [ripplesilicon.ai](https://ripplesilicon.ai/)
 - Zhihu Column (Chinese): [https://www.zhihu.com/column/c_2045062272595318728](https://www.zhihu.com/column/c_2045062272595318728)
