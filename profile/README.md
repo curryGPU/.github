@@ -2,7 +2,7 @@
 
 **English** | [中文](README_ZH.md)
 
-Full-stack GPU architecture, simulators, compilers, and chip engineering infrastructure — [ripplesilicon.ai](https://ripplesilicon.ai/)
+Full-stack GPU architecture, simulators, compilers, and chip engineering infrastructure — [currygpu.com](https://currygpu.com/) · [ripplesilicon.ai](https://ripplesilicon.ai/)
 
 We build an end-to-end GPU hardware and software stack spanning ISA specification, RTL design, cycle-accurate & multi-fidelity simulation, compiler/runtime toolchains, and multi-machine verification workflows. Selected foundational components and engineering documentation are open-sourced below.
 
@@ -16,4 +16,6 @@ We build an end-to-end GPU hardware and software stack spanning ISA specificatio
 
 ## Links
 
-- Website: [ripplesilicon.ai](https://ripplesilicon.ai/)
+- Project Website: [currygpu.com](https://currygpu.com/)
+- Company Website: [ripplesilicon.ai](https://ripplesilicon.ai/)
+- Zhihu Column (Chinese): [https://www.zhihu.com/column/c_2045062272595318728](https://www.zhihu.com/column/c_2045062272595318728)
